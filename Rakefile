@@ -1,6 +1,6 @@
 #!/usr/bin/ruby -wKU
 task :default => :run
 
-task :rund do
+task :run do
   require './lib/hello'
 end
